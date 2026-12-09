@@ -202,12 +202,16 @@ class Akash:
 
 | Project | What it does | Stack |
 |---|---|---|
-| [**Serverless customer form**](https://github.com/akash-skyhighdev/repo-1) | Lambda and S3 app that saves customer records as JSON, with a live list view. | AWS Lambda, S3, JavaScript |
-| [**Bedrock document Q&A**](https://github.com/akash-skyhighdev/repo-2) | RAG chatbot on Amazon Bedrock with per-user document isolation. | Flask, Bedrock, S3, Cognito |
-| [**Student Management System**](https://github.com/akash-skyhighdev/repo-3) | A web application to manage student records | Python (Flask), HTML, CSS. mysql |
-| [**Project four**](https://github.com/akash-skyhighdev/repo-4) | Replace with a one-line description. | HTML, CSS, JavaScript |
+| [**Student Management System**](https://github.com/akash-skyhighdev/student_management.git) | A web application to manage student records | Python (Flask), HTML, CSS. mysql |
+| [**resilient-multilayer-web-architecture**](https://github.com/akash-skyhighdev/resilient-multilayer-web-architecture.git) | Highly available, auto-scaling multi-tier web application deployed on AWS | EC2, VPC, Autoscaling , Load balancer , Security group  |
 
 ---
+## 🚀 upcoming projects
+
+| Project |
+
+| [**Serverless customer form**](https://github.com/akash-skyhighdev/repo-1) | Lambda and S3 app that saves customer records as JSON, with a live list view. | AWS Lambda, S3, JavaScript |
+| [**Bedrock document Q&A**](https://github.com/akash-skyhighdev/repo-2) | RAG chatbot on Amazon Bedrock with per-user document isolation. | Flask, Bedrock, S3, Cognito |
 
 ## 🎓 Learning
 
